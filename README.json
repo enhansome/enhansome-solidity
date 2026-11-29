@@ -17,11 +17,11 @@
                 "id": 40892817,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T03:20:09Z",
-                "open_issues": 915,
+                "last_commit": "2026-11-29T00:14:18Z",
+                "open_issues": 919,
                 "owner": "argotorg",
                 "repo": "solidity",
-                "stars": 25783,
+                "stars": 25782,
                 "topics": [
                   "blockchain",
                   "cpp",
@@ -243,11 +243,11 @@
                 "id": 501990676,
                 "language": "Solidity",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T03:01:17Z",
-                "open_issues": 6,
+                "last_commit": "2026-11-29T03:01:07Z",
+                "open_issues": 5,
                 "owner": "SunWeb3Sec",
                 "repo": "DeFiHackLabs",
-                "stars": 6853,
+                "stars": 6852,
                 "topics": [
                   "defi",
                   "ethereum",
@@ -274,7 +274,7 @@
                 "open_issues": 61,
                 "owner": "crytic",
                 "repo": "building-secure-contracts",
-                "stars": 2488,
+                "stars": 2489,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:16:43.774Z"
@@ -337,7 +337,7 @@
                 "open_issues": 4,
                 "owner": "sigp",
                 "repo": "solidity-security-blog",
-                "stars": 1523,
+                "stars": 1522,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:16:43.774Z"
@@ -428,7 +428,7 @@
                     "open_issues": 4,
                     "owner": "trailofbits",
                     "repo": "publications",
-                    "stars": 1920,
+                    "stars": 1921,
                     "topics": [
                       "academic-papers",
                       "conference-presentations",
@@ -474,7 +474,7 @@
                     "open_issues": 4,
                     "owner": "mixbytes",
                     "repo": "audits_public",
-                    "stars": 532,
+                    "stars": 531,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:16:43.774Z"
@@ -530,7 +530,7 @@
                     "open_issues": 2,
                     "owner": "fravoll",
                     "repo": "solidity-patterns",
-                    "stars": 3325,
+                    "stars": 3324,
                     "topics": [
                       "smart-contract",
                       "solidity",
@@ -556,7 +556,7 @@
                     "open_issues": 6,
                     "owner": "libevm",
                     "repo": "subway",
-                    "stars": 2206,
+                    "stars": 2205,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:16:43.774Z"
@@ -577,7 +577,7 @@
                     "open_issues": 20,
                     "owner": "flashbots",
                     "repo": "simple-arbitrage",
-                    "stars": 2123,
+                    "stars": 2122,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:16:43.774Z"
@@ -783,7 +783,7 @@
                     "open_issues": 86,
                     "owner": "Uniswap",
                     "repo": "v3-core",
-                    "stars": 5073,
+                    "stars": 5075,
                     "topics": [
                       "automated-market-maker",
                       "core",
@@ -809,7 +809,7 @@
                     "open_issues": 85,
                     "owner": "compound-finance",
                     "repo": "compound-protocol",
-                    "stars": 2032,
+                    "stars": 2031,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:16:43.774Z"
@@ -826,11 +826,11 @@
                     "id": 289845062,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T17:44:08Z",
-                    "open_issues": 7,
+                    "last_commit": "2026-11-28T15:26:46Z",
+                    "open_issues": 8,
                     "owner": "sushi-labs",
                     "repo": "sushiswap",
-                    "stars": 1944,
+                    "stars": 1942,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:16:43.774Z"
@@ -851,7 +851,7 @@
                     "open_issues": 6,
                     "owner": "bancorprotocol",
                     "repo": "contracts-solidity",
-                    "stars": 903,
+                    "stars": 902,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:16:43.774Z"
@@ -872,7 +872,7 @@
                     "open_issues": 56,
                     "owner": "ensdomains",
                     "repo": "ens-contracts",
-                    "stars": 731,
+                    "stars": 732,
                     "topics": [
                       "ethereum",
                       "solidity"
@@ -896,7 +896,7 @@
                     "open_issues": 59,
                     "owner": "OlympusDAO",
                     "repo": "olympus-contracts",
-                    "stars": 718,
+                    "stars": 717,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:16:43.774Z"
@@ -967,7 +967,7 @@
                     "open_issues": 25,
                     "owner": "trusttoken",
                     "repo": "contracts-pre22",
-                    "stars": 318,
+                    "stars": 317,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:16:43.774Z"
@@ -1100,7 +1100,7 @@
                 "open_issues": 15,
                 "owner": "ethereum-boilerplate",
                 "repo": "ethereum-boilerplate",
-                "stars": 4131,
+                "stars": 4128,
                 "topics": [
                   "bsc-boilerplate",
                   "dapp-boilerplate",
@@ -1170,7 +1170,7 @@
                 "open_issues": 2,
                 "owner": "PaulRBerg",
                 "repo": "hardhat-template",
-                "stars": 1971,
+                "stars": 1970,
                 "topics": [
                   "blockchain",
                   "ethereum",
@@ -1434,10 +1434,10 @@
             "language": "Solidity",
             "license": "MIT",
             "last_commit": "2026-11-28T03:10:10Z",
-            "open_issues": 342,
+            "open_issues": 344,
             "owner": "OpenZeppelin",
             "repo": "openzeppelin-contracts",
-            "stars": 27372,
+            "stars": 27370,
             "topics": [
               "ethereum",
               "evm",
@@ -1461,7 +1461,7 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-25T16:03:24Z",
-            "open_issues": 105,
+            "open_issues": 109,
             "owner": "otter-sec",
             "repo": "anchor",
             "stars": 5176,
@@ -1518,7 +1518,7 @@
             "open_issues": 77,
             "owner": "Uniswap",
             "repo": "v3-periphery",
-            "stars": 1332,
+            "stars": 1333,
             "topics": [
               "automated-market-maker",
               "bug-bounty",
@@ -1612,7 +1612,7 @@
             "language": "Solidity",
             "license": "MIT",
             "last_commit": "2026-11-15T14:41:51Z",
-            "open_issues": 5,
+            "open_issues": 6,
             "owner": "fulldecent",
             "repo": "erc721",
             "stars": 1044,
@@ -1706,7 +1706,7 @@
             "open_issues": 81,
             "owner": "TrueFiEng",
             "repo": "Waffle",
-            "stars": 959,
+            "stars": 958,
             "topics": []
           },
           "first_seen": "2026-08-28T06:16:43.774Z"
@@ -1773,7 +1773,7 @@
             "open_issues": 36,
             "owner": "solidstate-network",
             "repo": "solidstate-solidity",
-            "stars": 473,
+            "stars": 472,
             "topics": [
               "buidler",
               "crypto",
@@ -2338,8 +2338,8 @@
                 "id": 404320053,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T03:36:47Z",
-                "open_issues": 273,
+                "last_commit": "2026-11-29T00:19:28Z",
+                "open_issues": 276,
                 "owner": "foundry-rs",
                 "repo": "foundry",
                 "stars": 10781,
@@ -2384,7 +2384,7 @@
                 "open_issues": 171,
                 "owner": "dapphub",
                 "repo": "dapptools",
-                "stars": 2121,
+                "stars": 2120,
                 "topics": [
                   "dapp",
                   "ethereum",
@@ -2513,7 +2513,7 @@
                 "language": "Rust",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T15:26:01Z",
-                "open_issues": 45,
+                "open_issues": 47,
                 "owner": "alloy-rs",
                 "repo": "core",
                 "stars": 971,
@@ -2662,11 +2662,11 @@
                 "id": 1152936905,
                 "language": "Lean",
                 "license": "MIT",
-                "last_commit": "2026-11-27T23:41:41Z",
-                "open_issues": 53,
+                "last_commit": "2026-11-29T01:27:53Z",
+                "open_issues": 47,
                 "owner": "lfglabs-dev",
                 "repo": "verity",
-                "stars": 171,
+                "stars": 175,
                 "topics": []
               },
               "first_seen": "2026-09-14T00:22:35.491Z"
@@ -2712,7 +2712,7 @@
                 "open_issues": 4,
                 "owner": "RyuuGan",
                 "repo": "sol-merger",
-                "stars": 154,
+                "stars": 155,
                 "topics": [
                   "flattener",
                   "merger",
@@ -2798,8 +2798,8 @@
                 "id": 1223590168,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-27T17:05:29Z",
-                "open_issues": 6,
+                "last_commit": "2026-11-28T19:18:04Z",
+                "open_issues": 4,
                 "owner": "ChainBench",
                 "repo": "OpenChainBench",
                 "stars": 11,
@@ -2894,7 +2894,7 @@
                 "open_issues": 40,
                 "owner": "sc-forks",
                 "repo": "solidity-coverage",
-                "stars": 999,
+                "stars": 998,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:16:43.774Z"
@@ -2942,7 +2942,7 @@
                 "open_issues": 22,
                 "owner": "crytic",
                 "repo": "solc-select",
-                "stars": 816,
+                "stars": 815,
                 "topics": [
                   "ethereum",
                   "solidity"
@@ -2992,7 +2992,7 @@
                 "open_issues": 57,
                 "owner": "Tenderly",
                 "repo": "tenderly-cli",
-                "stars": 590,
+                "stars": 589,
                 "topics": [
                   "alerting",
                   "cli",
@@ -3218,7 +3218,7 @@
                 "open_issues": 527,
                 "owner": "crytic",
                 "repo": "slither",
-                "stars": 6424,
+                "stars": 6423,
                 "topics": [
                   "ethereum",
                   "solidity",
@@ -3303,7 +3303,7 @@
                 "open_issues": 23,
                 "owner": "pashov",
                 "repo": "skills",
-                "stars": 1328,
+                "stars": 1330,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -3339,7 +3339,7 @@
                 "open_issues": 95,
                 "owner": "argotorg",
                 "repo": "sourcify",
-                "stars": 966,
+                "stars": 965,
                 "topics": [
                   "ethereum",
                   "smart-contracts",
@@ -3429,7 +3429,7 @@
                 "open_issues": 134,
                 "owner": "embarklabs",
                 "repo": "embark",
-                "stars": 3764,
+                "stars": 3763,
                 "topics": [
                   "blockchain",
                   "dapp",
@@ -3599,7 +3599,7 @@
                 "open_issues": 309,
                 "owner": "hyperledger-solang",
                 "repo": "solang",
-                "stars": 1382,
+                "stars": 1381,
                 "topics": [
                   "blockchain",
                   "bpf",
@@ -3761,7 +3761,7 @@
                 "language": "Kotlin",
                 "license": "MIT",
                 "last_commit": "2026-11-15T23:23:08Z",
-                "open_issues": 19,
+                "open_issues": 18,
                 "owner": "intellij-solidity",
                 "repo": "intellij-solidity",
                 "stars": 1098,
@@ -3957,7 +3957,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:11:10.100Z",
+    "last_updated": "2026-11-29T03:12:06.207Z",
     "original_repository_info": {
       "archived": false,
       "description": "⟠ A curated list of awesome Solidity resources, libraries, tools and more",
@@ -3966,10 +3966,10 @@
       "language": null,
       "license": null,
       "last_commit": "2026-11-18T09:01:46Z",
-      "open_issues": 14,
+      "open_issues": 16,
       "owner": "bkrem",
       "repo": "awesome-solidity",
-      "stars": 7081,
+      "stars": 7080,
       "topics": [
         "awesome",
         "awesome-list",
